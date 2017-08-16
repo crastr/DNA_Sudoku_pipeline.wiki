@@ -13,7 +13,7 @@
 bowtie2-build -f [Your reference fasta file] [Your desired output prefix]
 ```
 2) Create a pooling table of the following architecture:
-#?????
+# ?????
 
 3) Create a cfg.file containing all  information necessary for the run.
 4) Run the pipeline like that: `perl *.pl --cfg [path to cfg file]`

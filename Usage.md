@@ -43,7 +43,7 @@ bowtie2-build -f [Your reference fasta file] [Your desired output prefix]
 |--fa|[string]|Path to fasta containing 454 reads|
 |--q|[string]|Path to quality file for 454 reads|
 |--scheme|[string]|Path to file containig pooling scheme.|
-|--demult|[string]|Path to fasta-file containing demultiplication primers. Pool identificator should be the first token in a sequence header.|
+|--demult|[string]|Path to fasta-file containing demultiplication primers. The beginning of primer sequence header will be used for pool naming|
 |--trseq5|[string]|A list of files containing comma-separated sequences to trim from 5’end.|
 |--trseq3|[string]|A list of files containing comma-separated sequences to trim from 3’end.|
 |--trer|[float]|Value of trimming error tolerance. Value ] 0  Default 0.2.|

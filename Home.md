@@ -25,26 +25,33 @@ The pipeline itself requires no installation.
 2) Create a pooling table of the following architecture
 3) Create a cfg.file containing all  information necessary for the run.
 4) Run the pipelinr like: perl *.pl --cfg [path to cfg file]
-
+###### Path to cfg file
 |Parameters|Type|Description|
 |:---|:---:|:---|
 |--cfg | string | Path to cfg-file. Can be overridden with command line parameters.|
+###### Miscelanious
+|Parameters|Type|Description|
+|:---|:---:|:---|
 |--n| [int] |max number of threads (2 by default)|
 |--gatk| [string] |Custom GATK location. If not set the included version will be used.|
 |--454tofq| [string] |Path to a 454-to-fastq converting script|
 
 
-----Procedures----
-|--fq| [string]|Path to the fastq read file.|
+###### Procedures
+|Parameters|Type|Description|
+|:---|:---:|:---|
 |--dmpf|[string]|Path to folder containing demultiplexed reads. If set - script starts with “Reads mapping” step.|
 |--bam|[string]|Path to merged bam-file, reads of different pools must be marked by ?? tag. If set - script starts with “SNP-calling” step.|
 |--vcf|[string]|Path to VCF file. If set - script starts with depooling step.|
-# Run_parameters
+###### Run_parameters
 |--prefix|[string]|Prefix added to all generated files, “run” by default.|
 |--wf|[string]|Work folder.|
-|--gm|[boolean]|Graphic monitor on depooling process.|
+|--gm|[flag]|Graphic monitor on depooling process.|
 |--output|[string]|Output directory|
----Data---
+###### Data
+|Parameters|Type|Description|
+|:---|:---:|:---|
+|--fq| [string]|Path to the fastq read file.|
 |--fa|[string]|Path to fasta containing 454 reads|
 |--q|[string]|Path to quality file for 454 reads|
 |--scheme|[string]|Path to file containig pooling scheme.|

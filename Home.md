@@ -8,4 +8,5 @@ The pipeline is dependent on the following programs:
 * Cutadapt http://cutadapt.readthedocs.io/en/stable/guide.html
 * Samtools http://samtools.sourceforge.net/
 * GATK.jar is present in the bin directory of the repository. Alternatively can be installed separately and the path can be added to the cfg file.
+
 The pipeline itself requires no installation. 

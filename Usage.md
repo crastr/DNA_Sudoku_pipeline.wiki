@@ -2,6 +2,7 @@
 1) Reads in solexa/454 format
 2) Reference in fasta format
 3) Bed-file containing regions of interest for reference
+# ??? пример файла(можно ссылкой)
 4) A list of files containing comma-separated sequences to trim from 5’end.
 5) A list of files containing comma-separated sequences to trim from 3’end.
 6) Fasta-file containing demultiplication primers. 

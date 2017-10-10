@@ -9,6 +9,7 @@ perl dna_sudoku_devel.pl [options]
  - depooling.
 Pipeline can start from any stage depending on the provided files.
 
+## Files needed
 1) Reads in solexa/454 format
 2) Reference in fasta format
 3) Bed-file containing regions of interest for reference
@@ -23,12 +24,13 @@ Pipeline can start from any stage depending on the provided files.
 ```
 bowtie2-build -f [Your reference fasta file] [Your desired output prefix]
 ```
-2) Create a pooling table of the following architecture:
+2) Create a pooling table of the like ????:
 # ?????
 
 3) Create a cfg.file containing all  information necessary for the run.
 4) Run the pipeline like: `perl ???.pl --cfg [path to cfg file]`
 
+####Available options
 ###### Path to cfg file
 |Parameter|Type|Description|
 |:---|:---:|:---|
@@ -68,9 +70,7 @@ bowtie2-build -f [Your reference fasta file] [Your desired output prefix]
 |--T|[string]|Options for SNV-calling. Possible values: HaplotypeCaller, or ???|
 |--gt_mode [string]|[string]|Options for SNV-calling gt_mode. . Possible values: “???” or ???|z
 
-## Files needed
-Bold parameters are required for the corresponding stage and following stages.
-
+#### All available options
 (Parameters marked with * are triggers for this stage. If defined, the pipeline begins with the chosen stage. 
 ### Pooling scheme 
 |Parameter| Description |

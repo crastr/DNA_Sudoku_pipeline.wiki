@@ -30,7 +30,7 @@ bowtie2-build -f [Your reference fasta file] [Your desired output prefix]
 3) Create a cfg.file containing all  information necessary for the run.
 4) Run the pipeline like: `perl ???.pl --cfg [path to cfg file]`
 
-####Available options
+#### Available options
 ###### Path to cfg file
 |Parameter|Type|Description|
 |:---|:---:|:---|

@@ -132,6 +132,7 @@ bowtie2-build -f [Your reference fasta file] [Your desired output prefix]
 
 ### Configuration file
 Configuration file is a plain text file. Each line contains an option and its value separated by a white-space. Values defined in a configuration file will be overridden by parameters of command line.
+
 |Parameter| Description |
 |--|--|
 | -cfg | Path to configuration file. |

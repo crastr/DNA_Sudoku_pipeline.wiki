@@ -1,7 +1,7 @@
 ## Launch
 perl dna_sudoku_devel.pl [options]
 ## Process
-Pipeline **dePoP** comprises several sequential stages:
+**dePoP** consists of:
  - raw reads demultiplexing and trimming
  - reads mapping
  - snp-calling

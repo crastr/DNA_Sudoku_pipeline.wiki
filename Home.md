@@ -10,12 +10,12 @@ dePoP automatizes de-multiplexing, trimming, mapping, snp-calling of raw NGS-rea
 dePoP is adapted for work in Linux OS.
 
 ## Installation
-### The pipeline itself requires no installation, but requires the following tools be present in the $PATH variable. he pipeline has the following dependencies:
+The pipeline itself requires no installation, but requires the following tools be present in the $PATH variable. he pipeline has the following dependencies:
 
 * Bowtie2 ver X or newer http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
 * Cutadapt http://cutadapt.readthedocs.io/en/stable/guide.html
 * Samtools http://samtools.sourceforge.net/
-###
+
 The following tools are included in repository and **alternatively can be installed separately and included in pipeline by defined options**:
 
 * s-dePooler

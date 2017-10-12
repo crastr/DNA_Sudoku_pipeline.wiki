@@ -19,8 +19,3 @@ The pipeline itself requires no installation, but requires the following tools b
 The following tools are included in repository and alternatively can be installed separately and included in pipeline by defined options:
 * [Genome Analysis Toolkit (GATK)](https://software.broadinstitute.org/gatk/) .
 * ***s-dePooler***
-
-The following tools are included in repository and **alternatively can be installed separately and included in pipeline by defined options**:
-
-* s-dePooler
-* Genome Analysis Toolkit (GATK) 

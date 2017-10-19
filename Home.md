@@ -1,7 +1,7 @@
 Welcome to the dePoP wiki!
 ## Overview
 
-dePoP is a pipeline designed for analysis of NGS-sequences of pooled samples, it identifies the carriers of rare Nucleotide Variants (NV) using sequence reads of overlapping pools, a process we called *de-pooling*. 
+dePoP is a pipeline designed for analysis of NGS-sequences of pooled samples. It identifies the carriers of rare Nucleotide Variants (NV) using sequence reads of overlapping pools, a process we called *de-pooling*. 
 ***dePoP*** automatizes de-multiplexing, trimming, mapping, snp-calling of raw NGS-reads and performs de-pooling using ***s-dePooler*** - a novel java application.
 
 dePoP is adapted for work in Linux OS.

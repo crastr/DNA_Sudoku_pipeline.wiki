@@ -1,5 +1,4 @@
 Welcome to the dePoP wiki!
-# Manual
 ## Overview
 DNA_Sudoku is a pipeline designed for analysis of binned samples of different origin - it transforms reads in 454/Solexa formats into tables showing correspondence between polymorphisms and individual samples(patients). 
 Overview

@@ -1,5 +1,5 @@
 ## All available options
-(Parameters marked with * are triggers for this stage. If defined, the pipeline begins with the chosen stage. 
+Parameters marked with * are triggers for this stage. If defined, the pipeline begins with the chosen stage. 
 ### Pooling scheme 
 |Parameter| Description |
 |:--|:--|

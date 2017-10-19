@@ -27,7 +27,7 @@
 |Parameter| Description |
 |:--|:--|
 | -vcf\* | Path to VCF-file. File should contains all Pool identificators as Samples. File must be indexed. |
-| - regions | Path to bed file, containing coordinates of regions of interest. |
+| -regions | Path to bed file, containing coordinates of regions of interest. |
 
 ### dePoP options
 |Parameter|Type|Description|
@@ -52,7 +52,7 @@
 | -conf | [float] | Confidence interval inside Allele-Pool distribution. Value (0.6; 0.95] |
 | -mp | [float] | Mixing accuracy Value [1; 10]|
 | -time_limit | [integer] | Time in millisecunds for combination check. |
-| -cmb_limit | [integer] |  Power of number combination that will be checked before interapted. |
+| -cmb_limit | [integer] |  Power of number of combination that will be checked before interruption. |
 | -tries | [integer] | Maximal number of variants distributions of alleles between pools. |
 | -success | [integer] | Number of successfully depooled tries. |
 | -noIndels | [flag] | No insertion or deletions polymorphisms. |
